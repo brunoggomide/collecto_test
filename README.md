@@ -10,7 +10,7 @@ Backend that implements the requested scope using only the required stack (no Do
 - **GET /user/collection** — aggregated holdings by product. Cached in Redis (TTL 60s). Cache is invalidated after a successful purchase.
 - Sequelize migrations & seeders (users, products, product_shares, transactions). Seed user: demo@collecto.test / secret123.
 
-> Dev-only helper: `POST /users` exists to create users via Postman during development. Remove/disable before submission if the scope forbids signup.
+> Dev-only helper: `POST /signup` exists to create users via Postman during development. Remove/disable before submission if the scope forbids signup.
 
 ## Technologies
 
